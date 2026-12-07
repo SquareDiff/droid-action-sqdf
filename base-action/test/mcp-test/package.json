@@ -9,6 +9,7 @@
     "body-parser": "^2.4.0",
     "path-to-regexp": "^8.4.0",
     "proxy-addr": "^2.0.8",
-    "qs": "^6.16.0"
+    "qs": "^6.16.0",
+    "cross-spawn": "^7.1.1"
   }
 }
